@@ -1,0 +1,155 @@
+:root { 
+	--brand:#8c1d40; 
+	--accent:#ffc627; 
+	--ink:#191919; 
+	--paper:#fff; 
+	--surface:#f1f1f1; 
+	--max:70rem; 
+	--space:1rem; 
+	}
+
+*, *::before, *::after {
+	box-sizing:border-box;
+	}
+
+body { 
+	margin:0; 
+	color:var(--ink); 
+	background:var(--paper); 
+	font:1rem/1.5 Arial,sans-serif; 
+	}
+
+.skip-link { 
+	position:absolute; 
+	left:.5rem; 
+	top:-6rem; 
+	z-index:20; 
+	background:var(--paper); 
+	color:var(--ink); 
+	padding:.75rem; 
+	}
+
+.skip-link:focus { 
+	top:.5rem; 
+	}
+
+.site-header { 
+	background:var(--brand); 
+	color:var(--paper); 
+	padding:var(--space);
+	display:flex;
+	flex-direction:column;
+	}
+
+.brand { 
+	color:inherit; 
+	font-size:1.75rem; 
+	font-weight:700;
+	text-decoration:wavy underline var(--accent);
+	}
+
+.menu-button { 
+	background:var(--accent);
+	color:var(--ink);
+	border:2px solid var(--accent);
+	padding:.5rem;
+	font-size:1rem;
+	margin-top:.5rem;
+	font: inherit;
+	font-weight:700;
+	cursor:pointer;
+	min-height: 3rem;
+	}
+
+.menu-button:hover, .menu-button:focus-visible {
+	background:var(--ink);
+	color:var(--accent);
+	}
+
+nav {
+	width:100%;
+	}
+.nav-list { 
+	list-style:none; 
+	margin:.75rem 0 0; 
+	padding:0; 
+	display:flex;
+	flex-direction:column;
+	}
+
+.nav-list a { 
+	display:block; 
+	color:var(--paper); 
+	padding:.75rem; 
+	text-decoration:none;
+	min-height: 3rem;
+	border-radius: 0.25rem;
+	}
+
+.nav-list a:hover {
+	background:var(--accent);
+	color:var(--ink);
+}
+.nav-list a:focus-visible, .brand:focus-visible, .skip-link:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 2px;
+	}
+
+.nav-list a:active {
+	background:var(--accent);
+	color:var(--ink);
+	transform: scale(0.95);
+}
+
+.nav-list a[aria-current="page"] {
+	background:var(--accent);
+	color:var(--ink);
+	font-weight:700;
+	}
+
+main, footer { 
+	width:min(100% - 2rem,var(--max)); 
+	margin-inline:auto; 
+	}
+
+main { 
+	min-height:55vh; 
+	padding-block:2rem; 
+	}
+
+@media (max-width: 45.499rem) {
+    html.js .nav-list[data-open="false"] {
+        display: none;
+    }
+}
+@media (min-width: 45.5rem) {
+	.menu-button { 
+	display:none; 
+	}
+	.brand {
+		font-size:3rem;
+	}
+	.nav-list {
+		flex-direction:row;
+		flex-wrap:wrap;
+		justify-content:left; 
+		gap:1.5rem; 
+	}
+}
+
+@media (min-width: 80rem) {
+	.site-header {
+		flex-direction:column;  
+		align-items:center; 
+		gap:var(--space); 
+	}
+	.brand {
+		font-size:4.5rem;
+	}
+	.nav-list {
+		flex-direction:row;
+		flex-wrap:wrap;
+		justify-content:center; 
+		gap:1.5rem; 
+	}
+}
