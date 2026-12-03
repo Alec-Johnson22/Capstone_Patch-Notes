@@ -21,6 +21,9 @@
 	--color-alt-text: var(--color-dark-gray);
 	--color-button-bg: var(--color-orange);
 	--color-button-hover: var(--color-dark-orange);
+	--color-table-green: #98FB98;
+	--color-table-red: #FF7F7F;
+	--color-table-cost: #FFD700;
 
 	/* Size Tokens */
 	--max:70rem; 
@@ -214,6 +217,59 @@ a {
 .guide {
 	background-color: var(--color-guide-tag);
 	text-align: center;
+}
+
+/* || Table Styles */
+table {
+	border-collapse: collapse;
+	width: 100%;
+	border: 1px solid var(--color-dark-gray);
+}
+th, td {
+	border: 1px solid var(--color-dark-gray);
+	padding: 0.5rem;
+}
+.table-header, .table-info {
+	background-color: color-mix(in srgb, var(--color-sage) 50%, var(--color-dark-gray));
+	color: var(--color-text);
+	font-weight: bold;
+	text-align: center;
+}
+.table-check, .table-x, .table-cost {
+	align-items: center;
+	text-align: center;
+}
+.table-check {
+	background-color: color-mix(in srgb, var(--color-table-green) 50%, var(--color-dark-gray));
+}
+.table-x {
+	background-color: color-mix(in srgb, var(--color-table-red) 50%, var(--color-dark-gray));
+}
+.table-cost {
+	background-color: color-mix(in srgb, var(--color-table-cost) 50%, var(--color-dark-gray));
+}
+.table-button {
+	background-color: color-mix(in srgb, var(--color-dark-gray) 50%, var(--color-off-white));
+	color: var(--color-text);
+	border: 1px solid var(--color-text);
+	padding: 0.5rem 1rem;
+	transition: background 0.3s ease, color 0.3s ease, transform 0.1s ease;
+	width: 100%;
+	height: 100%;
+	cursor: pointer;
+}
+.table-button:hover {
+	background-color: var(--color-button-bg);
+	color: var(--color-text);
+}
+.table-button:focus-visible {
+	outline: 2px solid var(--color-button-bg);
+	outline-offset: 2px;
+}
+.table-button:active {
+	background-color: var(--color-button-hover);
+	color: var(--color-text);
+	transform: scale(0.95);
 }
 
 @keyframes slideUp {
