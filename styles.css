@@ -14,8 +14,9 @@
 	--color-panel: var(--color-med-gray);
 	--color-text: var(--color-off-white);
 	--color-text-sub: var(--color-sage);
-	--color-gaming-tag: var(--color-orange);
-	--color-tcg-tag: var(--color-violet);
+	--color-review-tag: var(--color-orange);
+	--color-news-tag: var(--color-violet);
+	--color-guide-tag: var(--color-sage);
 	--color-alt-theme-bg: var(--color-yellow);
 	--color-alt-text: var(--color-dark-gray);
 	--color-button-bg: var(--color-orange);
@@ -57,6 +58,12 @@ body {
 	padding:var(--space);
 	display:flex;
 	flex-direction:column;
+	}
+
+.site-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	text-align: center;
 	}
 
 .brand { 
@@ -134,6 +141,84 @@ main {
 	min-height:55vh; 
 	padding-block:2rem; 
 	}
+
+
+
+
+
+/* WORKING ON THESE CARDS */
+a {
+	text-decoration: none;
+}
+
+.featured p {
+	background-color: var(--color-alt-theme-bg);
+	color: var(--color-alt-text);
+	text-align: center;
+}
+
+.card-row {
+	display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    gap: 1rem;
+    width: 100%;
+    padding-inline: 1rem;
+	justify-content: space-between;
+    text-align: center;
+}
+
+.card {
+	background-color: var(--color-panel);
+	border: .25rem solid var(--color-text-sub);
+	padding: .5rem;
+	min-width: 0;
+	max-width: 600px;
+	height: 100%;
+	margin: .5rem;
+}
+
+.card h3 {
+	font-size: 1.25rem;
+	font-weight: 500;
+	color: var(--color-text);
+	text-align: center;
+	margin-block: .5rem;
+}
+
+.card img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	object-fit: cover;
+}
+
+.card p:not(.main-story) {
+	/*font-family: var(--font-family);
+	font-size: var(--text-base); */
+	color: var(--color-text);
+	text-align: center;
+}
+
+.review {
+	background-color: var(--color-review-tag);
+	text-align: center;
+}
+
+.news {
+	background-color: var(--color-news-tag);
+	text-align: center;
+}
+
+.guide {
+	background-color: var(--color-guide-tag);
+	text-align: center;
+}
+
+
+
+
+
+
 
 @media (max-width: 45.499rem) {
     html.js .nav-list[data-open="false"] {
