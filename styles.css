@@ -68,7 +68,7 @@ body {
 
 .brand { 
 	color:inherit; 
-	font-size:1.75rem; 
+	font-size:3rem; 
 	font-weight:700;
 	text-decoration:wavy underline var(--color-button-bg);
 	}
@@ -142,10 +142,6 @@ main {
 	padding-block:2rem; 
 	}
 
-
-
-
-
 /* WORKING ON THESE CARDS */
 a {
 	text-decoration: none;
@@ -214,18 +210,26 @@ a {
 	text-align: center;
 }
 
-
-
-
-
-
-
+/* || MEDIA QUERIES */
+/* Making sure the Site Name doesn't break on small screens */
+@media (max-width: 439px) { 
+	.brand {
+		font-size: 2rem;
+	}
+}
+/* Only show menu on small screens */
 @media (max-width: 45.499rem) {
     html.js .nav-list[data-open="false"] {
         display: none;
     }
 }
+
 @media (min-width: 45.5rem) {
+	.site-header {
+		flex-direction:column;  
+		align-items:center; 
+		gap:var(--space);
+	}
 	.menu-button { 
 	display:none; 
 	}
@@ -235,7 +239,7 @@ a {
 	.nav-list {
 		flex-direction:row;
 		flex-wrap:wrap;
-		justify-content:left; 
+		justify-content:center; 
 		gap:1.5rem; 
 	}
 }
