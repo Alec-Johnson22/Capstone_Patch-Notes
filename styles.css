@@ -35,10 +35,15 @@
 	}
 
 body { 
+	min-height:100vh;
 	margin:0; 
 	color:var(--color-text); 
-	background:linear-gradient(to bottom, var(--color-page), var(--color-sage),  var(--color-page)); 
+	background:linear-gradient(to bottom, var(--color-panel), var(--color-page)); 
 	font:1rem/1.5 Arial,sans-serif; 
+	}
+
+.special-page { 
+	background:linear-gradient(to bottom, var(--color-page), var(--color-sage),  var(--color-page)); 
 	}
 
 .skip-link { 
@@ -56,7 +61,8 @@ body {
 	}
 
 .site-header { 
-	background:var(--color-panel); 
+	background:linear-gradient(to bottom, var(--color-med-gray),  var(--color-dark-gray));
+	/*background:var(--color-panel); */
 	color:var(--color-text); 
 	padding:var(--space);
 	display:flex;
