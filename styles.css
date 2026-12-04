@@ -161,6 +161,11 @@ a {
 	text-decoration: none;
 }
 
+/* || Sticky Heading adjustments */
+#news, #reviews, #guides {
+	scroll-margin-top: 10rem;
+}
+
 /* || Card Row Styles */
 .featured p {
 	background-color: var(--color-alt-theme-bg);
@@ -298,7 +303,7 @@ input:focus-visible, textarea:focus-visible {
 	outline-offset: 2px;
 }
 .form-name, .form-email {
-	width: 30%;
+	width: 55%;
 }
 .form-message {
 	width: 100%;
@@ -367,6 +372,9 @@ input:focus-visible, textarea:focus-visible {
 		justify-content:center; 
 		gap:1.5rem; 
 	}
+	.form-name, .form-email {
+	width: 30%;
+}
 }
 /* Second Main Breakpoint */
 @media (min-width: 80rem) {

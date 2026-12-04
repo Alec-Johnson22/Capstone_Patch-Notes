@@ -25,6 +25,13 @@ if (button && list) {
         setMenuOpen(!isOpen);
     });
 
+    //Close the menu after a nav link is selected.
+    list.addEventListener("click", function (event) {
+        if (event.target.closest("a")) {
+            setMenuOpen(false);
+        }
+    });
+
     // Close an open menu with Escape and return keyboard focus to the button.
     document.addEventListener("keydown", function (event) {
         const isOpen = button.getAttribute("aria-expanded") === "true";
