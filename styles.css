@@ -62,7 +62,6 @@ body {
 
 .site-header { 
 	background:linear-gradient(to bottom, var(--color-med-gray),  var(--color-dark-gray));
-	/*background:var(--color-panel); */
 	color:var(--color-text); 
 	padding:var(--space);
 	display:flex;
@@ -205,8 +204,6 @@ a {
 }
 
 .card p:not(.main-story) {
-	/*font-family: var(--font-family);
-	font-size: var(--text-base); */
 	color: var(--color-text);
 	text-align: center;
 }
